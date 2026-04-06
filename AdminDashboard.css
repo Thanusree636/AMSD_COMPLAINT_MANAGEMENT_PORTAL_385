@@ -1,0 +1,71 @@
+.dashboard-container {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.dashboard-title {
+  color: #004080;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.empty-message {
+  text-align: center;
+  color: #666;
+}
+
+.complaints-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.complaints-table th, .complaints-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.complaints-table th {
+  background-color: #004080;
+  color: white;
+}
+
+.pending {
+  color: #d9534f;
+  font-weight: bold;
+}
+
+.resolved {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.resolve-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-right: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.resolve-btn:hover {
+  background-color: #0056b3;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}

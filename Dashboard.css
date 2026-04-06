@@ -1,0 +1,47 @@
+.dashboard-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.dashboard-title {
+  text-align: center;
+  color: #004080;
+  margin-bottom: 20px;
+}
+
+.empty-message {
+  text-align: center;
+  color: #666;
+}
+
+.complaints-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.complaints-table th,
+.complaints-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+.complaints-table th {
+  background: #004080;
+  color: white;
+}
+
+.pending {
+  color: #d9534f;
+  font-weight: bold;
+}
+
+.resolved {
+  color: #28a745;
+  font-weight: bold;
+}
